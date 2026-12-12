@@ -193,7 +193,7 @@ def main():
         for ax, ay, _, size in st["asteroids"]:
             r, c = int(round(ay)), int(round(ax))
             if size == 1:
-                draw_text(grid, rgb, r, c - 1, "<O>", (0.95, 0.45, 0.30))
+                draw_text(grid, rgb, r, c - 1, "<O>", (0.90, 0.45, 0.30))
             else:
                 draw_text(grid, rgb, r - 1, c - 1, "/#\\", (1.0, 0.35, 0.25))
                 draw_text(grid, rgb, r, c - 2, "<@@@>", (0.95, 0.25, 0.20))
